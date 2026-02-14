@@ -1,0 +1,385 @@
+/*************** Reset *********************/
+* {
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/************** fonts ************/
+
+@font-face {
+  font-family: "font_download_cizel";
+  src:
+    url("font_cinzel/cinzel-regular-webfont.woff") format("woff2"),
+    url("font_cinzel/cinzel-bold-webfont.woff2") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/************** menu ************/
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #4e1adb;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 25px;
+}
+
+.menu a:hover {
+  color: #ff0000;
+}
+
+/**********/
+
+.menu a {
+  /* styling af link-tekst før hover */
+  width: 100%;
+  color: #d65db1; /* svag/mat tekst som på det nederste billede */
+  text-decoration: none;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 16px;
+  /* background color er den del af koden der giver farve til det sorte område. farver */
+  background-color: rgb(191, 15, 203); /* sort “pille” */
+  color: rgb(255, 255, 255); /* hvid tekst */
+  font-weight: bold;
+
+  border-radius: 8px; /* runde hjørner ligesom øverste billede */
+  padding: 4px 12px;
+}
+
+/********/
+
+@media (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+}
+
+/************** background ************/
+
+main {
+  padding: 1rem 2rem;
+  margin: 0;
+}
+
+footer {
+  margin: 0;
+  padding: 0.5rem 2rem;
+}
+/************** farver ************/
+
+.color1 {
+  color: #ff6f91;
+}
+.color2 {
+  color: #845ec2;
+}
+.color3 {
+  color: #d65db1;
+}
+.color4 {
+  color: #ff9671;
+}
+.color5 {
+  color: #f9f871;
+}
+.color6 {
+  color: #ffc75f;
+}
+
+h1 {
+  color: rgb(255, 255, 255);
+  margin: 2rem;
+
+  font-family: "Climate Crisis", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "YEAR" 1979;
+}
+
+h2 {
+  text-align: center;
+  color: rgb(255, 255, 255);
+
+  color: rgb(252, 252, 252); /* her kan du frit skifte farve */
+  font-family: "font_download_cizel";
+}
+
+h3 {
+  margin-left: 1rem;
+  padding: 1rem;
+  color: antiquewhite;
+}
+
+p {
+  max-width: 65ch;
+  color: #f9718a;
+  margin-block: 2rem 2rem;
+  padding: 1rem 2rem 2rem 2rem;
+
+  font-family: "Krona One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.dl_grid_1-1 {
+  margin-left: 2rem;
+  color: #d65db1;
+}
+
+main {
+  max-width: 1300px;
+  margin-inline: auto;
+  padding: 0.5rem;
+}
+/************ **************** ***********/
+/************ baggrundsfarve ***********/
+body {
+  background-color: #845ec2;
+  background: linear-gradient(#2853ee, #185676, #2d276f);
+}
+/************ baggrundsfarve ***********/
+/************ **************** ***********/
+
+/************ **************** ***********/
+/************ link til computer ***********/
+
+.link_til_computer {
+  color: #fdfafb;
+  margin: 2rem;
+
+  display: inline-block; /* så vi kan styre bredde/padding */
+  border-radius: 8px; /* runde hjørner ligesom øverste billede */
+  padding: 4px 12px;
+
+  /* styling af link-tekst før hover */
+  color: rgba(203, 14, 220, 0.15); /* svag/mat tekst som på det nederste billede */
+  text-decoration: none;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 24px;
+
+  /* background color er den del af koden der giver farve til det sorte område. farver */
+  background-color: rgb(191, 15, 203); /* sort “pille” */
+  color: rgb(255, 255, 255); /* hvid tekst */
+  font-weight: bold;
+}
+
+/* Hele header-baren */
+.min_nav {
+  background-color: rgba(0, 0, 0, 0.3); /* halvtransparent mørk boks */
+  padding: 10px 30px; /* luft inde i boksen */
+}
+
+/* Fjern bullets og læg menupunkter på række */
+.min_nav ul {
+  margin: 0;
+  padding: 0;
+  gap: 20px; /* afstand mellem links */
+}
+
+/* Selve linksene */
+.min_nav a {
+  color: white; /* linkfarve */
+  text-decoration: none;
+  font-weight: 600;
+}
+
+ul {
+  color: rgb(255, 255, 255);
+}
+
+/************ link til computer ***********/
+/************ **************** ***********/
+
+.billede_forside_1 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box; /* så border/padding tæller med i bredden */
+}
+
+.billede_forside_2 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box; /* så border/padding tæller med i bredden */
+}
+
+.billede_min_computer_1 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box; /* så border/padding tæller med i bredden */
+}
+
+.billede_operativsystemer_1 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box;
+}
+
+.billede_operativsystemer_2 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box;
+}
+.billede_operativsystemer_3 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box;
+}
+
+.billede_komponenter_1 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box;
+}
+
+.billede_komponenter_2 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box;
+}
+
+.billede_komponenter_3 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box;
+}
+.billede_komponenter_4 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box;
+}
+.billede_komponenter_5 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box;
+}
+
+.billede_komponenter_6 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  margin: 1rem 0; /* luft over/under kassen */
+  box-sizing: border-box;
+}
+
+.galleri_1 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  box-sizing: border-box;
+  align-self: stretch;
+}
+.galleri_2 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  box-sizing: border-box;
+  align-self: stretch;
+}
+.galleri_3 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  box-sizing: border-box;
+  align-self: stretch;
+}
+.galleri_4 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  box-sizing: border-box;
+  align-self: stretch;
+}
+.galleri_5 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  box-sizing: border-box;
+  align-self: stretch;
+}
+.galleri_6 {
+  display: block; /* så margin virker som forventet */
+  max-width: 1200px; /* gør billedet mindre – justér tallet */
+  width: 100%; /* skaler inden for max-width */
+  border: 3px solid rgb(255, 255, 255); /* sort kant omkring billedet */
+  padding: 5px; /* lille afstand fra kant til billede */
+  box-sizing: border-box;
+  align-self: stretch;
+}

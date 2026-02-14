@@ -1,0 +1,196 @@
+/* Her bliver alt layoutmæssigt lavet og designet. koden er delt op i mobil site og desktop. alt det generelle bliver lavet i den anden css fil style.css */
+
+@media (max-width: 1200px) {
+  .menu {
+    display: none;
+  }
+
+  /************* Mobil **************/
+
+  .galleri_grid_1-1 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 kolonner */
+    gap: 10px;
+  }
+
+  .galleri_grid_1-1-1-1 {
+    width: 100%;
+    display: grid;
+    gap: 10px;
+  }
+  /* Alle billeder fylder som standard begge kolonner (fuld bredde) */
+  .galleri_grid_1-1-1-1 img {
+    width: 100%;
+  }
+
+  /* Billede 2 og 3 skal kun fylde én kolonne hver */
+  .galleri_grid_1-1-1-1 img:nth-child(2),
+  .galleri_grid_1-1-1-1 img:nth-child(3) {
+    grid-column: auto; /* de tager én kolonne hver */
+  }
+}
+
+/************* Desktop **************/
+
+@media (min-width: 1200px) {
+  /******************************************/
+  /************* Menu **************/
+
+  /******************************************/
+  /************* Min Computer **************/
+
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  /*************************************/
+  /************* Forside **************/
+
+  .forside_grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+
+    margin-bottom: 3rem;
+  }
+
+  .forside_grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  /************ *************** ***********/
+  /************* Lille grid **************/
+  .dl_grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-left: 2rem;
+  }
+
+  .order {
+    order: -1;
+  }
+
+  dl {
+    margin: 2rem; /* afstand udenom hele blokken */
+    color: #b9db0b;
+  }
+
+  /* overskriften i hvert par (fx "Personlig computer") */
+  dt {
+    margin: 0; /* ingen ekstra afstand ned til procenten */
+  }
+
+  /* teksten der hører til (fx "94%") */
+  dd {
+    margin: 0 0 1rem 0; /* kun afstand NEDAD til næste dt/dd‑par */
+  }
+
+  /**********************************************/
+  /************* Operativsystemer **************/
+
+  /************* Lille boks 1 **************/
+  .opera_grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 10px;
+    margin-left: 2rem;
+  }
+
+  /************* Lille boks 2 **************/
+  .opera_grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 10px;
+    margin-left: 2rem;
+  }
+
+  /************* Stor boks **************/
+  .opera_grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 2fr;
+    gap: 10px;
+    margin-left: 2rem;
+  }
+
+  .order_2 {
+    order: 21;
+  }
+
+  /*************************************/
+  /************* Galleri **************/
+
+  /************* Tekst **************/
+  .galleri_grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: baseline;
+  }
+  .galleri_lille_grid {
+    max-width: 65ch;
+  }
+
+  /************ Billederne *************/
+  .galleri_grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    grid-auto-rows: 320px;
+    object-fit: cover;
+    align-items: stretch;
+  }
+
+  .galleri_1 {
+    grid-column: 1 / span 2;
+    grid-row: 1 / span 2;
+  }
+
+  .galleri_grid_1-1 {
+    grid-column: 3 / span 2;
+  }
+
+  .galleri_4 {
+    grid-column: 3 / span 2;
+    grid-row: 2 / span 1;
+  }
+
+  .galleri_5 {
+    grid-column: 2 / span 3;
+    grid-row: 3 / span 1;
+  }
+
+  .galleri_6 {
+    grid-column: 1 / span 1;
+    grid-row: 3 / span 1;
+  }
+
+  .galleri_grid_1-1-1-1 img {
+    object-fit: cover;
+  }
+
+  /*************************************/
+  /************* komponenter **************/
+
+  /* GRID-CONTAINER: på mobil bare én kolonne (bokse under hinanden) */
+  .komponenter_grid_1-1-1 {
+    display: grid;
+    gap: 2rem;
+  }
+
+  .komponenter_grid_1-1-1 {
+    grid-template-columns: repeat(3, 1fr); /* 3 lige brede kolonner */
+  }
+
+  .column {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .column > :last-child {
+    margin-top: auto;
+  }
+}
